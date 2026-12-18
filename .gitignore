@@ -1,0 +1,10 @@
+# Kết quả build
+bin/
+obj/
+dist/
+
+# Tệp tạm của IDE
+.vs/
+*.user
+*.suo
+*.cache
