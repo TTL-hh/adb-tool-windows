@@ -6,7 +6,7 @@ Giao diện tối, tiếng Việt, không cần thư viện NuGet ngoài. Toàn 
 
 ## Tải và chạy
 
-Tải bản dựng sẵn tại mục **[Releases](../../releases)** của kho mã này:
+Tải bản dựng sẵn tại mục **[Releases](https://github.com/TTL-hh/adb-tool-windows/releases)** của kho mã này:
 
 | Bản | Tệp | Yêu cầu |
 | --- | --- | --- |
